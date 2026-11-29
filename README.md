@@ -172,13 +172,13 @@ Seed dodaje i pet potvrđenih rezervacija za danas i sutra u lokalu **Tima-Irma*
 ## Pokretanje desktop aplikacije — Windows
 
 1. Raspakujte ZIP arhivu iz GitHub Release-a
-2. Otvoriti Release folder
+2. Otvoriti folder `easytab_desktop/Release`
 3. Pokrenuti `easytab_desktop.exe`
 
 ## Pokretanje mobilne aplikacije — Android
 
 1. Pokrenite Android emulator
-2. Iz GitHub Release, pronađite datoteku app-release.apk
+2. Raspakujte ZIP arhivu iz GitHub Release-a i pronađite datoteku `easytab_mobile/app-release.apk`
 3. Deinstalirajte sve prethodne verzije aplikacije
 4. Prenesite i instalirajte .apk datoteku na emulator 
 5. Pokrenite EasyTab na uređaju
@@ -254,10 +254,10 @@ fit-build-20gg-mm-dd.zip
 ├── easytab_mobile/
 │   └── app-release.apk
 └── easytab_desktop/
-    └── build/windows/x64/runner/Release/
+    └── Release/
         ├── easytab_desktop.exe
         ├── flutter_windows.dll
-        └── data/
+        ├── data/
         └── ostale potrebne DLL datoteke
 ```
 

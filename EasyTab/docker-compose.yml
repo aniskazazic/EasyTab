@@ -57,6 +57,7 @@ services:
         - easytab-sql
     networks:
       - easytabnetwork
+    stop_grace_period: 10s
 
   easytab-rabbitmq:
     image: rabbitmq:3.13-management
