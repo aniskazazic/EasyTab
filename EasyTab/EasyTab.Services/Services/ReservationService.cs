@@ -396,6 +396,12 @@ namespace EasyTab.Services.Services
                 throw new UserException("Razlog otkazivanja je obavezan.");
             }
 
+            reason = reason.Trim();
+            if (reason.Length > 500)
+            {
+                throw new UserException("Razlog otkazivanja može imati najviše 500 karaktera.");
+            }
+
             if (IsLocaleStaff)
             {
                 await _localeAccessService.EnsureCanManageLocaleAsync(reservation.Table.LocaleId);
