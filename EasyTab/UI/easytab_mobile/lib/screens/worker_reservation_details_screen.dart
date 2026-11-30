@@ -520,7 +520,7 @@ class _CancellationReasonDialogState extends State<_CancellationReasonDialog> {
       content: TextField(
         controller: _controller,
         autofocus: true,
-        maxLength: 1000,
+        maxLength: 500,
         onChanged: (_) {
           if (_validationMessage != null) {
             setState(() => _validationMessage = null);

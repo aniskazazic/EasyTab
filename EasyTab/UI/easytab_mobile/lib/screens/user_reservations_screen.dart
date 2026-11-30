@@ -104,7 +104,7 @@ class _UserReservationsScreenState extends State<UserReservationsScreen>
               ),
               const SizedBox(height: 6),
               TextFormField(
-                maxLength: 1000,
+                maxLength: 500,
                 onChanged: (value) => enteredReason = value.trim(),
                 validator: (value) => (value ?? '').trim().isEmpty
                     ? 'Razlog otkazivanja je obavezan.'

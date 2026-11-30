@@ -49,7 +49,7 @@ class _CancellationReasonDialogState extends State<CancellationReasonDialog> {
             ),
           const SizedBox(height: 12),
           TextFormField(
-            maxLength: 1000,
+            maxLength: 500,
             maxLines: 3,
             onChanged: (value) => _reason = value.trim(),
             validator: (value) => (value ?? '').trim().isEmpty
